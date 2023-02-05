@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Agendas & Minutes",
+    "description": "",
+    "icon": "fa-regular fa-handshake",
+    "link": "/"
+  },
+  {
+    "title": "Special Events",
+    "description": "",
+    "icon": "fas fa-calendar",
+    "link": "/"
+  },
+  {
+    "title": "Apply Now",
+    "description": "",
+    "icon": "fas fa-clipboard-list",
+    "link": "/"
+  }
+]
