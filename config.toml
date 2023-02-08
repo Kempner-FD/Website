@@ -1,10 +1,10 @@
 baseURL = "https://example.com"
-title = "Kempner Volunteer Fire Department"
+title = "Kempner VFD"
 author = "username"
 languageCode = "en"
 DefaultContentLanguage = "en"
 enableInlineShortcodes = true
-theme = "tella"
+theme = "tella-kvfd"
 enableRobotsTXT = true
 
 # If you're using Google Analytics, you can enable this feature.
@@ -20,34 +20,31 @@ enableRobotsTXT = true
   googleFonts = true
 
   [params.logo]
-    main = "img/logo/logo.svg"
-    alt = "KVFD Logo"
+    text = "Kempner VFD"
+    text_style = "capitalize text-3xl font-bold"
+    main = "kvfd_logo.png"
+    alt = "Kempner VFD Logo"
 
     # The size parameter is the class name of tailwindcss
     # https://tailwindcss.com/
     size = "h-14"
 
   [params.site]
-    name = "KVFD"
+    name = "Kempner Volunteer Fire Department"
 
   [params.icon]
     #If you want to use FontAwesome, set this parameter to true.
     fontawesome = true
 
   [params.homepage_meta_tags]
-    meta_description = "A Hugo Theme for OSSProject, Companies, Organization..."
-    meta_og_title = "Tella"
+    meta_description = "Kempner Volunteer Fire Department"
+    meta_og_title = "KVFD"
     meta_og_type = "website"
     meta_og_url = "https://tella.pages.dev"
     meta_og_image = "https://raw.githubusercontent.com/opera7133/tella/master/images/tn.png"
-    meta_og_description = "A Hugo Theme for OSSProject, Companies, Organization..."
-    meta_twitter_card = "summary_large_image"
-    meta_twitter_site = "@username"
-    meta_twitter_creator = "@username"
+    meta_og_description = "Kempner Volunteer Fire Department"
 
 [menu]
-
-
   [[menu.main]]
     identifier = "about"
     name = "About Us"
@@ -65,6 +62,11 @@ enableRobotsTXT = true
     name = "Contact"
     url = "/contact/"
     weight = 3
+
+  [[menu.main]]
+    url = "https://www.facebook.com/KempnerVfd"
+    pre = "<i class='icon-facebook text-2xl'></i>"
+    weight = 4
 
   # Footer Menu
   [[menu.footer]]
