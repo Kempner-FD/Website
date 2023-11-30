@@ -1,25 +1,30 @@
 +++
-title = "About"
-description = "Hugo, the world's fastest framework for building websites"
-date = "2019-02-28"
-aliases = ["about-us", "about-hugo", "contact"]
+title = "About Kempner Fire Department"
+description = "About Kempner Fire Department"
+date = "2023-11-15"
+aliases = ["about-us", "about", "contact"]
 author = "Hugo Authors"
 +++
 
-Written in Go, Hugo is an open source static site generator available under the [Apache Licence 2.0.](https://github.com/gohugoio/hugo/blob/master/LICENSE) Hugo supports TOML, YAML and JSON data file types, Markdown and HTML content files and uses shortcodes to add rich content. Other notable features are taxonomies, multilingual mode, image processing, custom output formats, HTML/CSS/JS minification and support for Sass SCSS workflows.
+Welcome to the Kempner Volunteer Fire Department! We are a dedicated team of community members committed to ensuring the safety and well-being of the residents of Kempner and its surrounding areas. As a volunteer fire department, we take great pride in serving our community with professionalism, dedication, and a strong sense of duty.
 
-Hugo makes use of a variety of open source projects including:
+## Our Mission
 
-* https://github.com/yuin/goldmark
-* https://github.com/alecthomas/chroma
-* https://github.com/muesli/smartcrop
-* https://github.com/spf13/cobra
-* https://github.com/spf13/viper
+**"Dedicated to Protecting Lives and Property"**
 
-Hugo is ideal for blogs, corporate websites, creative portfolios, online magazines, single page applications or even a website with thousands of pages.
+The mission of the Kempner Volunteer Fire Department is to provide efficient and effective fire protection, rescue services, and emergency medical response to the residents and visitors of Kempner. We are devoted to safeguarding lives, property, and the environment through proactive prevention, education, and rapid response to emergencies.
 
-Hugo is for people who want to hand code their own website without worrying about setting up complicated runtimes, dependencies and databases.
+## Our History
 
-Websites built with Hugo are extremely fast, secure and can be deployed anywhere including, AWS, GitHub Pages, Heroku, Netlify and any other hosting provider.
+The Kempner Fire Department was established in 1972. Over the years, we have evolved and grown to meet the changing needs of our community. All firefighters and support members are 100% volunteers.
 
-Learn more and contribute on [GitHub](https://github.com/gohugoio).
+## Services We Provide
+
+- **Fire Suppression**: Our firefighters are equipped with state-of-the-art equipment to combat fires and protect property.
+- **Rescue Services**: From vehicle extrication to technical rescues, we are trained to respond to various rescue scenarios.
+- **Emergency Medical Services**: Our volunteers and Hamilton EMS provide timely and compassionate medical care to those in need with assistance.
+- **Mutual Aid**: We work with with neighboring fire departments by sharing resources, personnel, and expertise to effectively manage and control fires or other emergencies that may overwhelm the capabilities of a single jurisdiction. Mutual aid agreements and partnerships enhance the overall emergency response capabilities, ensuring a coordinated and efficient effort to protect lives and property across interconnected communities.
+
+## How You Can Support Us
+
+The Kempner Volunteer Fire Department relies on the support of the community to fulfill its mission. There are various ways you can contribute, including volunteering, attending community events, and making donations. Your support ensures that we can continue to serve Kempner with the highest level of professionalism and dedication.

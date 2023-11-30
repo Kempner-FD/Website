@@ -1,20 +1,20 @@
 [
   {
-    "title": "Agendas & Minutes",
+    "title": "About the Department",
     "description": "",
     "icon": "fa-regular fa-handshake",
-    "link": "/"
+    "link": "/about"
   },
   {
-    "title": "Special Events",
+    "title": "Our Team",
     "description": "",
-    "icon": "fas fa-calendar",
-    "link": "/"
+    "icon": "fa-solid fa-people-group",
+    "link": "/team"
   },
   {
     "title": "Apply Now",
     "description": "",
     "icon": "fas fa-clipboard-list",
-    "link": "/"
+    "link": "/recruitment"
   }
 ]

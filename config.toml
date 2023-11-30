@@ -15,68 +15,101 @@ enableRobotsTXT = true
 
 [params]
 
-  mainSections = ['news']
+mainSections = ['news']
 
-  googleFonts = true
+googleFonts = true
 
-  [params.logo]
-    text = "Kempner VFD"
-    text_style = "capitalize text-3xl font-bold"
-    main = "kvfd_logo.png"
-    alt = "Kempner VFD Logo"
+[params.logo]
+text = "Kempner VFD"
+text_style = "capitalize text-3xl font-bold"
+main = "kvfd_logo.png"
+alt = "Kempner VFD Logo"
 
-    # The size parameter is the class name of tailwindcss
-    # https://tailwindcss.com/
-    size = "h-14"
+# The size parameter is the class name of tailwindcss
+# https://tailwindcss.com/
+size = "h-14"
 
-  [params.site]
-    name = "Kempner Volunteer Fire Department"
+[params.site]
+name = "Kempner Volunteer Fire Department"
 
-  [params.icon]
-    #If you want to use FontAwesome, set this parameter to true.
-    fontawesome = true
+[params.icon]
+#If you want to use FontAwesome, set this parameter to true.
+fontawesome = true
 
-  [params.homepage_meta_tags]
-    meta_description = "Kempner Volunteer Fire Department"
-    meta_og_title = "KVFD"
-    meta_og_type = "website"
-    meta_og_url = "https://tella.pages.dev"
-    meta_og_image = "https://raw.githubusercontent.com/opera7133/tella/master/images/tn.png"
-    meta_og_description = "Kempner Volunteer Fire Department"
+[params.homepage_meta_tags]
+meta_description = "Kempner Volunteer Fire Department"
+meta_og_title = "KVFD"
+meta_og_type = "website"
+meta_og_url = "https://kempnerfd.com"
+meta_og_image = ""
+meta_og_description = "Kempner Volunteer Fire Department"
 
 [menu]
-  
-  [[menu.main]]
-    identifier = "news"
-    name = "News"
-    url = "/news/"
-    weight = 2
-  
-  [[menu.main]]
-    identifier = "about"
-    name = "About Us"
-    url = "/about/"
-    weight = 1
-  
-  [[menu.main]]
-    identifier = "contact"
-    name = "Contact"
-    url = "/contact/"
-    weight = 3
 
-  [[menu.main]]
-    url = "https://www.facebook.com/KempnerVfd"
-    pre = "<i class='icon-facebook text-2xl'></i>"
-    weight = 4
+[[menu.main]]
+identifier = "home"
+name = "Home"
+url = "/"
+weight = 1
 
-  # Footer Menu
-  [[menu.footer]]
-    name = "Home"
-    url = "/"
-    weight = 1
+[[menu.main]]
+identifier = "about"
+name = "About Us"
+url = "/about"
+weight = 2
 
-  [[menu.footer]]
-    name = "Facebook"
-    url = "https://www.facebook.com/KempnerVfd"
-    pre = "<i class='icon-facebook text-2xl'></i>"
-    weight = 2
+[[menu.main]]
+identifier = "recruitment"
+name = "Recruitment"
+url = "/recruitment"
+weight = 2
+
+[[menu.main]]
+identifier = "contact"
+name = "Contact"
+url = "/contact"
+weight = 3
+
+[[menu.main]]
+identifier = "facebook"
+name = ""
+url = "https://www.facebook.com/KempnerVfd"
+pre = "<i class='fab fa-facebook fa-lg'></i>"
+weight = 4
+
+[[menu.main]]
+identifier = "instagram"
+name = ""
+url = "https://www.instagram.com/kempnervfd/"
+pre = "<i class='fab fa-instagram fa-lg'></i>"
+weight = 5
+
+# Footer Menu
+[[menu.footer]]
+name = "Home"
+url = "/"
+weight = 1
+
+[[menu.footer]]
+identifier = "about"
+name = "About Us"
+url = "/about/"
+weight = 2
+
+[[menu.footer]]
+identifier = "recruitment"
+name = "Recruitment"
+url = "/recruitment"
+weight = 2
+
+[[menu.footer]]
+name = "Facebook"
+url = "https://www.facebook.com/KempnerVfd"
+pre = "<i class='icon-facebook text-2xl'></i>"
+weight = 3
+
+[[menu.footer]]
+name = "Instagram"
+url = "https://www.instagram.com/kempnervfd/"
+pre = "<i class='fab fa-instagram fa-lg'></i>"
+weight = 4
