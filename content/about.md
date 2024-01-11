@@ -23,7 +23,7 @@ The Kempner Fire Department was established in 1972. Over the years, we have evo
 - **Fire Suppression**: Our firefighters are equipped with state-of-the-art equipment to combat fires and protect property.
 - **Rescue Services**: From vehicle extrication to technical rescues, we are trained to respond to various rescue scenarios.
 - **Emergency Medical Services**: Our volunteers and Hamilton EMS provide timely and compassionate medical care to those in need with assistance.
-- **Mutual Aid**: We work with with neighboring fire departments by sharing resources, personnel, and expertise to effectively manage and control fires or other emergencies that may overwhelm the capabilities of a single jurisdiction. Mutual aid agreements and partnerships enhance the overall emergency response capabilities, ensuring a coordinated and efficient effort to protect lives and property across interconnected communities.
+- **Mutual Aid**: We with neighboring fire departments by sharing resources, personnel, and expertise to effectively manage and control fires or other emergencies that may overwhelm the capabilities of a single jurisdiction. Mutual aid agreements and partnerships enhance the overall emergency response capabilities, ensuring a coordinated and efficient effort to protect lives and property across interconnected communities.
 
 ## How You Can Support Us
 

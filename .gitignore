@@ -25,3 +25,4 @@ _testmain.go
 node_modules/
 .DS_Store
 themes/
+public/

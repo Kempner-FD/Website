@@ -1,4 +1,4 @@
-baseURL = "https://example.com"
+baseURL = "https://www.kempnerfd.com"
 title = "Kempner VFD"
 author = "username"
 languageCode = "en"
@@ -61,7 +61,7 @@ weight = 2
 [[menu.main]]
 identifier = "recruitment"
 name = "Recruitment"
-url = "/recruitment"
+url = "/recruit"
 weight = 2
 
 [[menu.main]]
@@ -99,7 +99,7 @@ weight = 2
 [[menu.footer]]
 identifier = "recruitment"
 name = "Recruitment"
-url = "/recruitment"
+url = "/recruit"
 weight = 2
 
 [[menu.footer]]
