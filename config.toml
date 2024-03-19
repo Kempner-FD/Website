@@ -13,6 +13,9 @@ enableRobotsTXT = true
 # Disqus Comment System
 #disqusShortname = ""
 
+[renderer]
+unsafe = true
+
 [params]
 
 mainSections = ['news']

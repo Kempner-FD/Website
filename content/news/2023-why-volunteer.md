@@ -1,10 +1,12 @@
-+++
-author = "Chris Wharton"
-title = "Why Volunteer?"
-date = "2023-11-30"
-description = "Why someone should join a Volunteer Fire Department."
-tags = []
-+++
+---
+title: Why Volunteer?
+date: 2023-11-30
+description: Why someone should join a Volunteer Fire Department.
+tags: []
+params:
+  author: Chris Wharton
+  image: /img/news/2023-why-volunteer/FIREFIGHTER-GEAR-RACKS.JPEG
+---
 
 Joining a Volunteer Fire Department can be a rewarding experience for individuals who are passionate about serving their community and making a positive impact. Here are several reasons why someone might consider joining a Volunteer Fire Department:
 
