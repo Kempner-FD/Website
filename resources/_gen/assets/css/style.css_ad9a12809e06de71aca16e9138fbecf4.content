@@ -2326,7 +2326,3 @@ video {
     line-height: 2rem;
   }
 }
-
-.content-gallery img {
-  float: left;
-}

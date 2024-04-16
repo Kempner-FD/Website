@@ -21,6 +21,7 @@ unsafe = true
 mainSections = ['news']
 
 googleFonts = true
+googleAnalytics = "G-B0L67FMRPC"
 
 [params.logo]
 text = "Kempner VFD"
