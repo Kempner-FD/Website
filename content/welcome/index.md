@@ -20,7 +20,7 @@ All Fire department personal must follow and abide by the KVFD Standard operatin
 
 
 ## Vehicle training
-In order to be cleared on vehicles please refer to the following. Vehicles are cleared in order and can not be skipped
+In order to be cleared on vehicles please refer to the following. Vehicles are cleared in order and can not be skipped unless authorized by an officer.
 
 - Study Section 14 for Class "B" Exempt
    - [Texas Commercial Motor Vehicle Drivers Handbook](https://www.dps.texas.gov/internetforms/forms/dl-7c.pdf)
