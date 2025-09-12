@@ -18,42 +18,52 @@ All Fire department personal must follow and abide by the KVFD Standard operatin
 - Complete "Courage To Be Safe" 
    - [https://www.fireherolearningnetwork.com/](https://www.fireherolearningnetwork.com/)
 
-
 ## Vehicle training
-In order to be cleared on vehicles please refer to the following. Vehicles are cleared in order and can not be skipped unless authorized by an officer.
+
+In order to be cleared on vehicles, please refer to the following. Vehicles are cleared in order and can not be skipped unless authorized by an officer.
+  
 
 - Study Section 14 for Class "B" Exempt
-   - [Texas Commercial Motor Vehicle Drivers Handbook](https://www.dps.texas.gov/internetforms/forms/dl-7c.pdf)
+- [Texas Commercial Motor Vehicle Drivers Handbook](https://www.dps.texas.gov/internetforms/forms/dl-7c.pdf)
 - Schedule your Class "B" Exempt Test
-   - [Texas DPS scheduler](https://www.txdpsscheduler.com/)
+- [Texas DPS scheduler](https://www.txdpsscheduler.com/)
+
+  
 
 ### 1. Support Vehicles
-- Must have a valid drivers license
+
+- Must have a valid driver's license
+
 
 ### 2. Medical Vehicles, Boost trucks
-- Must be a on firefighter status with department
-- Must have a valid drivers license
+
+- Must be a firefighter status with the department
+- Must have a valid driver's license
 - Cleared on radio communications
 - Cleared to run code (Lights and Sirens)
 - Must know the location of equipment on the vehicles
 - Know how to run and pump the boosters
-- Completed drivers training
+- Completed driver's training
+
 
 ### 3. Brush Trucks (All)
-- Must be a on firefighter status with department
+
+- Must be a firefighter status with the department
 - Cleared on radio communications
 - Cleared to run code (Lights and Sirens)
 - Must know the location of equipment on the vehicles
 - Class "B" Exempt driver's license
 - Know how to run and pump
-- Completed drivers training
+- Completed driver's training
+  
 
 ### 4. Tender and Engine
-- Must be a on firefighter status with department
+
+- Must be a firefighter status with the department
 - Cleared on radio communications
 - Cleared to run code (Lights and Sirens)
 - Must know the location of equipment on the vehicles
 - Class "B" Exempt driver's license
 - Know how to run and pump
-- Completed drivers training 
-- Can not use extrication tools until you completed formal training
+- Completed driver's training 
+- Can not use extrication tools until you have completed formal training
